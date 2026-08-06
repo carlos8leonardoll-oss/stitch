@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #131313;
+    color: #e5e2e1;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: 'Anybody', sans-serif;
+}
+
+.font-headline {
+  font-family: 'Anybody', sans-serif;
+}
+
+.font-label {
+  font-family: 'Geist', sans-serif;
+}
+
+/* Custom Leon Games Gaming Effects */
+.glow-red-sm {
+  text-shadow: 0 0 8px rgba(230, 0, 0, 0.6);
+}
+
+.glow-red-lg {
+  box-shadow: 0 0 25px rgba(230, 0, 0, 0.5);
+}
+
+.btn-primary-leon {
+  background-color: #e60000;
+  color: #ffffff;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  font-family: 'Geist', sans-serif;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 4px;
+}
+
+.btn-primary-leon:hover {
+  background-color: #ff1a1a;
+  box-shadow: 0 0 18px rgba(230, 0, 0, 0.65);
+  transform: translateY(-1px);
+}
+
+.btn-primary-leon:active {
+  transform: scale(0.97);
+}
+
+.btn-secondary-leon {
+  background-color: transparent;
+  border: 1px solid rgba(229, 226, 225, 0.3);
+  color: #e5e2e1;
+  transition: all 0.25s ease;
+  font-family: 'Geist', sans-serif;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 4px;
+}
+
+.btn-secondary-leon:hover {
+  border-color: #e60000;
+  color: #ffffff;
+  box-shadow: 0 0 12px rgba(230, 0, 0, 0.3);
+}
+
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-hover:hover {
+  border-top: 2px solid #e60000;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6), 0 0 15px rgba(230, 0, 0, 0.2);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0e0e0e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e60000;
+}
